@@ -1,8 +1,14 @@
-# Curiosity
+# CoMind (In Development)
 
-A local-first experiment in conversational planning and follow-up.
+A proactive AI companion for personal planning, continuous feedback, and mixed-initiative human–AI collaboration.
 
-打开 **Curiosity.html** 即可使用，不需要安装依赖、注册或配置 API。界面为中文。自用模式采用设备时间。右上角的演示模式使用独立的模拟时钟和示例记录。
+**v0.1.0-alpha.1 · 个人试用版**　当前版本使用本地规则模拟对话、排期和追问，尚未接入 AI 模型。
+
+## 快速开始
+
+从 [Releases](https://github.com/bettybettytang/comind-ai/releases) 下载 **CoMind.html**，放进固定文件夹，双击并用常用浏览器打开。第一次可以切换到「演示」，点「试一试」体验多任务排期、冲突处理和进度反馈。点「回到自用」即可记录个人安排。
+
+已在使用仓库里的 **Curiosity.html** 时，请继续沿用原路径和浏览器。此文件名为兼容旧记录而保留，与同版本的下载件内容一致。无需安装依赖、注册或配置 API。界面为中文。自用模式采用设备时间，演示模式使用独立的模拟时钟和示例记录。
 
 ## 试用
 

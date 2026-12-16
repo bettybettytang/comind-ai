@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-content">
-<title>Curiosity · 个人伙伴</title>
+<title>CoMind (In Development)</title>
 <style>
 *{box-sizing:border-box}
 :root{font:16px/1.75 "PingFang SC","苹方-简","Noto Sans SC","Microsoft YaHei",sans-serif;color:#202125;background:#fcfcfd;--gray:#696c76;--w:min(728px,calc(100% - 40px))}
@@ -276,7 +276,7 @@ dialog .scene small{display:block;color:#65697e;font-size:12px}
 #viewport{overflow-x:auto}#days{overflow:hidden}#days button{flex:none}#list{overscroll-behavior:contain}</style>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="orb" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.25"><ellipse cx="16" cy="16" rx="8" ry="14" transform="rotate(45 16 16)"/><ellipse cx="16" cy="16" rx="8" ry="14" transform="rotate(-45 16 16)"/></g></symbol></defs></svg>
-<header><div class="logo"><svg width="29" height="29" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4"><ellipse cx="16" cy="16" rx="8" ry="14" transform="rotate(45 16 16)"/><ellipse cx="16" cy="16" rx="8" ry="14" transform="rotate(-45 16 16)"/></svg>Curiosity <span id="clock"></span></div>
+<header><div class="logo"><svg width="29" height="29" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4"><ellipse cx="16" cy="16" rx="8" ry="14" transform="rotate(45 16 16)"/><ellipse cx="16" cy="16" rx="8" ry="14" transform="rotate(-45 16 16)"/></svg>CoMind <span id="clock"></span></div>
 <nav><button id="mode" style="font-size:13px;padding:5px">演示</button><button id="scenes">试一试</button><button id="mobileCal">收起日历</button><button id="history" class="icon" title="对话记录" aria-label="对话记录" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 5v6h6M12 7v5l3 2"/></svg></button><button id="fresh" class="icon" title="添加事项" aria-label="添加事项"><svg viewBox="0 0 24 24"><path d="M12 4H6a3 3 0 0 0-3 3v11a3 3 0 0 0 3 3h11a3 3 0 0 0 3-3v-6M10 11l8.5-8.5a2.12 2.12 0 0 1 3 3L13 14l-4 1z"/></svg></button></nav></header>
 <div id="menu" hidden><strong>全部事项</strong><div id="threads"></div><button id="export">导出本地记录</button><button id="restore">恢复个人备份</button><input hidden type="file" id="backup" accept=".json"></div>
 <div id="space"><main>
@@ -939,7 +939,7 @@ $('step').onclick=()=>{more=false;advance(15);render()}
 $('history').onclick=()=>{listInto($('threads'),[...all].reverse());$('menu').hidden=!$('menu').hidden}
 $('fresh').onclick=()=>{s=null;more=false;fill('');render()}
 document.addEventListener('click',e=>{if(!e.target.closest('#menu,#history'))$('menu').hidden=true})
-$('export').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({schema:'curiosity-1',mode:demo?'demo':'personal',all,log,now},null,2)],{type:'application/json'}));a.download='Curiosity.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)}
+$('export').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({schema:'curiosity-1',mode:demo?'demo':'personal',all,log,now},null,2)],{type:'application/json'}));a.download='CoMind.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)}
 for(const b of document.querySelectorAll('[data-demo]'))b.onclick=()=>send(scenarios[+b.dataset.demo][1])
 $('scenes').onclick=()=>{
  popup('试一试')
